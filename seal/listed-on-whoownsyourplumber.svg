@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64" role="img" aria-label="Listed on WhoOwnsYourPlumber.org">
+ <rect width="240" height="64" fill="#102B49" rx="9"/>
+ <g font-family="sans-serif" font-weight="bold" text-anchor="middle" x="120">
+  <text x="120" y="22" font-size="11" letter-spacing="2" fill="#9CD4FF">LISTED ON</text>
+  <text x="120" y="46" font-size="15" fill="#fff">WhoOwnsYour<tspan fill="#9CD4FF">Plumber</tspan>.org</text>
+ </g>
+</svg>

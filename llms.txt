@@ -1,0 +1,181 @@
+# WhoOwnsYourPlumber
+
+WhoOwnsYourPlumber is a free public resource for homeowners to research Plumbing contractor ownership. The public database covers 67 markets across the U.S., Canada and UK. Each company record includes its ownership classification and sources.
+
+## Key public pages
+
+- / — Home page. Overview of the project and its mission.
+- /lookup — Ownership lookup. Search 5,576 public contractor records by company name or location.
+- /database/colorado/ — Colorado Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/massachusetts/ — Massachusetts Plumbing contractor ownership database. 88 source-linked Plumbing ownership records in Massachusetts. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/california/ — California Plumbing contractor ownership database. 761 source-linked Plumbing ownership records in California. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/san-francisco/ — California Plumbing contractor ownership database. 227 source-linked Plumbing records in San Francisco Bay Area. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/texas/ — Texas Plumbing contractor ownership database. 368 source-linked Plumbing ownership records in Texas. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/dallas/ — Texas Plumbing contractor ownership database. 139 source-linked Plumbing records in Dallas–Fort Worth. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/austin/ — Texas Plumbing contractor ownership database. 11 source-linked Plumbing records in Austin. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/san-antonio/ — Texas Plumbing contractor ownership database. 7 source-linked Plumbing records in San Antonio. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/new-york/ — New York Plumbing contractor ownership database. 92 source-linked Plumbing ownership records in New York. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/maine/ — Maine Plumbing contractor ownership database. 40 source-linked Plumbing ownership records in Maine. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/montana/ — Montana Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/new-hampshire/ — New Hampshire Plumbing contractor ownership database. 46 source-linked Plumbing ownership records in New Hampshire. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/vermont/ — Vermont Plumbing contractor ownership database. 55 source-linked Plumbing ownership records in Vermont. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/rhode-island/ — Rhode Island Plumbing contractor ownership database. 41 source-linked Plumbing ownership records in Rhode Island. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/connecticut/ — Connecticut Plumbing contractor ownership database. 64 source-linked Plumbing ownership records in Connecticut. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/florida/ — Florida Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/philadelphia/ — Philadelphia Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/pennsylvania/ — Pennsylvania Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/richmond/ — Virginia Plumbing contractor ownership database. 75 source-linked Plumbing ownership records in Virginia. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/detroit/ — Michigan Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/atlanta/ — Georgia · Atlanta Plumbing contractor ownership database. 68 source-linked Plumbing ownership records in Georgia. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/phoenix/ — Arizona Plumbing contractor ownership database. 74 source-linked Plumbing ownership records in Arizona. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/ontario/ — Ontario, Canada Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/ohio/ — Ohio Plumbing contractor ownership database. 70 source-linked Plumbing ownership records in Ohio. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /database/nevada/ — Nevada Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/north-carolina/ — North Carolina Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/illinois/ — Illinois Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/indiana/ — Indiana Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/missouri/ — Missouri Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/wisconsin/ — Wisconsin Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/minnesota/ — Minnesota Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/kansas/ — Kansas Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/nebraska/ — Nebraska Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/south-dakota/ — South Dakota Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/north-dakota/ — North Dakota Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/alabama/ — Alabama Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/kentucky/ — Kentucky Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/oklahoma/ — Oklahoma Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/south-carolina/ — South Carolina Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/washington/ — Washington Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/oregon/ — Oregon Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/delaware/ — Delaware Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/mississippi/ — Mississippi Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/new-jersey/ — New Jersey Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/maryland/ — Maryland Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/utah/ — Utah Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/louisiana/ — Louisiana Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/tennessee/ — Tennessee Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/iowa/ — Iowa Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/british-columbia/ — British Columbia Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/market/arkansas-nwa/ — Northwest Arkansas Plumbing contractor ownership database. See independent and family owned listings and those with Private Equity or corporate parents, with sources.
+- /database/new-mexico/ — New Mexico Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/idaho/ — Idaho Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/central-arkansas/ — Central Arkansas Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/hawaii/ — Hawaii Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/west-virginia/ — West Virginia Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/wyoming/ — Wyoming Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/alaska/ — Alaska Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/washington-dc/ — Washington, DC Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/quebec/ — Quebec Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/alberta/ — Alberta Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/manitoba/ — Manitoba Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/saskatchewan/ — Saskatchewan Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/nova-scotia/ — Nova Scotia Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/new-brunswick/ — New Brunswick Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/newfoundland-and-labrador/ — Newfoundland and Labrador Plumbing contractor ownership database. See independent and family owned listings and those with Private Equity or corporate parents, with sources.
+- /database/prince-edward-island/ — Prince Edward Island Plumbing contractor ownership database. See independent and family owned listings and those with Private Equity or corporate parents, with sources.
+- /database/yukon/ — Yukon Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/northwest-territories/ — Northwest Territories Plumbing contractor ownership database. See independent and family owned listings and those with Private Equity or corporate parents, with sources.
+- /database/nunavut/ — Nunavut Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/united-kingdom/ — United Kingdom Plumbing contractor ownership database. See which are independent or family owned and which have a Private Equity or corporate parent, with sources.
+- /database/england/ — England, UK Plumbing contractor ownership database. 134 source-linked Plumbing records in England. Companies are listed as independent, Private Equity, corporate-owned, or under review.
+- /press — Press boilerplate, live catalog facts, methodology link, and downloadable brand assets.
+- /map — National U.S., Canadian and UK map of public contractor records.
+- /map/colorado/ — Colorado Plumbing Ownership Map. Map 326 mapped source-linked Plumbing ownership records across Colorado. Select a company to review its ownership evidence.
+- /map/massachusetts/ — Massachusetts Plumbing Ownership Map. Map 88 mapped source-linked Plumbing ownership records across Massachusetts. Select a company to review its ownership evidence.
+- /map/california/ — California Plumbing Ownership Map. Map 761 mapped source-linked Plumbing ownership records across California. Select a company to review its ownership evidence.
+- /map/san-francisco/ — California Plumbing Ownership Map. Map 227 mapped source-linked Plumbing ownership records across California. Select a company to review its ownership evidence.
+- /map/texas/ — Texas Plumbing Ownership Map. Interactive map of Texas Plumbing contractor ownership. See ownership records by region.
+- /map/dallas/ — Texas Plumbing Ownership Map. Interactive map of Dallas–Fort Worth Plumbing contractor ownership. See ownership records by region.
+- /map/austin/ — Texas Plumbing Ownership Map. Interactive map of Austin Plumbing contractor ownership. See ownership records by region.
+- /map/san-antonio/ — Texas Plumbing Ownership Map. Interactive map of San Antonio Plumbing contractor ownership. See ownership records by region.
+- /map/new-york/ — New York Plumbing Ownership Map. Interactive map of New York Plumbing contractor ownership. See ownership records by region.
+- /map/maine/ — Maine Plumbing Ownership Map. Interactive map of Maine Plumbing contractor ownership. See ownership records by region.
+- /map/montana/ — Montana Plumbing Ownership Map. Interactive map of Montana Plumbing contractor ownership. See ownership records by region.
+- /map/new-hampshire/ — New Hampshire Plumbing Ownership Map. Interactive map of New Hampshire Plumbing contractor ownership. See ownership records by region.
+- /map/vermont/ — Vermont Plumbing Ownership Map. Interactive map of Vermont Plumbing contractor ownership. See ownership records by region.
+- /map/rhode-island/ — Rhode Island Plumbing Ownership Map. Interactive map of Rhode Island Plumbing contractor ownership. See ownership records by region.
+- /map/connecticut/ — Connecticut Plumbing Ownership Map. Interactive map of Connecticut Plumbing contractor ownership. See ownership records by region.
+- /map/florida/ — Florida Plumbing Ownership Map. Map 85 mapped source-linked Plumbing ownership records across Florida. Select a company to review its ownership evidence.
+- /map/philadelphia/ — Philadelphia Plumbing Ownership Map. Interactive map of Philadelphia Plumbing contractor ownership. See ownership records by region.
+- /map/pennsylvania/ — Pennsylvania Plumbing Ownership Map. Interactive map of Pennsylvania Plumbing contractor ownership. See ownership records by region.
+- /map/richmond/ — Virginia Plumbing Ownership Map. Interactive map of Virginia Plumbing contractor ownership. See ownership records by region.
+- /map/detroit/ — Michigan Plumbing Ownership Map. Interactive map of Michigan Plumbing contractor ownership. See ownership records by region.
+- /map/atlanta/ — Atlanta Plumbing Ownership Map. Interactive map of Atlanta Plumbing contractor ownership. See ownership records by region.
+- /map/phoenix/ — Arizona Plumbing Ownership Map. Interactive map of Arizona Plumbing contractor ownership. See ownership records by region.
+- /map/ontario/ — Ontario, Canada Plumbing Ownership Map. Interactive map of Ontario, Canada Plumbing contractor ownership. See ownership records by region.
+- /map/ohio/ — Ohio Plumbing Ownership Map. Map 70 mapped source-linked Plumbing ownership records across Ohio. Select a company to review its ownership evidence.
+- /map/nevada/ — Nevada Plumbing Ownership Map. Map 67 mapped source-linked Plumbing ownership records across Nevada. Select a company to review its ownership evidence.
+- /map/north-carolina/ — North Carolina Plumbing Ownership Map. Map 197 mapped source-linked Plumbing ownership records across North Carolina. Select a company to review its ownership evidence.
+- /map/illinois/ — Illinois Plumbing Ownership Map. Map 92 mapped source-linked Plumbing ownership records across Illinois. Select a company to review its ownership evidence.
+- /map/indiana/ — Indiana Plumbing Ownership Map. Map 74 mapped source-linked Plumbing ownership records across Indiana. Select a company to review its ownership evidence.
+- /map/missouri/ — Missouri Plumbing Ownership Map. Map 66 mapped source-linked Plumbing ownership records across Missouri. Select a company to review its ownership evidence.
+- /map/wisconsin/ — Wisconsin Plumbing Ownership Map. Map 69 mapped source-linked Plumbing ownership records across Wisconsin. Select a company to review its ownership evidence.
+- /map/minnesota/ — Minnesota Plumbing Ownership Map. Map 210 mapped source-linked Plumbing ownership records across Minnesota. Select a company to review its ownership evidence.
+- /map/kansas/ — Kansas Plumbing Ownership Map. Map 69 mapped source-linked Plumbing ownership records across Kansas. Select a company to review its ownership evidence.
+- /map/nebraska/ — Nebraska Plumbing Ownership Map. Map 51 mapped source-linked Plumbing ownership records across Nebraska. Select a company to review its ownership evidence.
+- /map/south-dakota/ — South Dakota Plumbing Ownership Map. Map 43 mapped source-linked Plumbing ownership records across South Dakota. Select a company to review its ownership evidence.
+- /map/north-dakota/ — North Dakota Plumbing Ownership Map. Map 41 mapped source-linked Plumbing ownership records across North Dakota. Select a company to review its ownership evidence.
+- /map/alabama/ — Alabama Plumbing Ownership Map. Map 66 mapped source-linked Plumbing ownership records across Alabama. Select a company to review its ownership evidence.
+- /map/kentucky/ — Kentucky Plumbing Ownership Map. Map 67 mapped source-linked Plumbing ownership records across Kentucky. Select a company to review its ownership evidence.
+- /map/oklahoma/ — Oklahoma Plumbing Ownership Map. Map 70 mapped source-linked Plumbing ownership records across Oklahoma. Select a company to review its ownership evidence.
+- /map/south-carolina/ — South Carolina Plumbing Ownership Map. Map 67 mapped source-linked Plumbing ownership records across South Carolina. Select a company to review its ownership evidence.
+- /map/washington/ — Washington Plumbing Ownership Map. Map 70 mapped source-linked Plumbing ownership records across Washington. Select a company to review its ownership evidence.
+- /map/oregon/ — Oregon Plumbing Ownership Map. Map 64 mapped source-linked Plumbing ownership records across Oregon. Select a company to review its ownership evidence.
+- /map/delaware/ — Delaware Plumbing Ownership Map. Map 35 mapped source-linked Plumbing ownership records across Delaware. Select a company to review its ownership evidence.
+- /map/mississippi/ — Mississippi Plumbing Ownership Map. Map 49 mapped source-linked Plumbing ownership records across Mississippi. Select a company to review its ownership evidence.
+- /map/new-jersey/ — New Jersey Plumbing Ownership Map. Map 80 mapped source-linked Plumbing ownership records across New Jersey. Select a company to review its ownership evidence.
+- /map/maryland/ — Maryland Plumbing Ownership Map. Map 70 mapped source-linked Plumbing ownership records across Maryland. Select a company to review its ownership evidence.
+- /map/utah/ — Utah Plumbing Ownership Map. Map 66 mapped source-linked Plumbing ownership records across Utah. Select a company to review its ownership evidence.
+- /map/louisiana/ — Louisiana Plumbing Ownership Map. Map 62 mapped source-linked Plumbing ownership records across Louisiana. Select a company to review its ownership evidence.
+- /map/tennessee/ — Tennessee Plumbing Ownership Map. Map 69 mapped source-linked Plumbing ownership records across Tennessee. Select a company to review its ownership evidence.
+- /map/iowa/ — Iowa Plumbing Ownership Map. Map 243 mapped source-linked Plumbing ownership records across Iowa. Select a company to review its ownership evidence.
+- /map/british-columbia/ — British Columbia Plumbing Ownership Map. Map 93 mapped source-linked Plumbing ownership records across British Columbia. Select a company to review its ownership evidence.
+- /map/market/arkansas-nwa/ — Northwest Arkansas Plumbing Ownership Map. Interactive map of Northwest Arkansas Plumbing contractor ownership. See ownership records by region.
+- /map/new-mexico/ — New Mexico Plumbing Ownership Map. Map 51 mapped source-linked Plumbing ownership records across New Mexico. Select a company to review its ownership evidence.
+- /map/idaho/ — Idaho Plumbing Ownership Map. Map 45 mapped source-linked Plumbing ownership records across Idaho. Select a company to review its ownership evidence.
+- /map/central-arkansas/ — Central Arkansas Plumbing Ownership Map. Map 49 mapped source-linked Plumbing ownership records across Central Arkansas. Select a company to review its ownership evidence.
+- /map/hawaii/ — Hawaii Plumbing Ownership Map. Map 32 mapped source-linked Plumbing ownership records across Hawaii. Select a company to review its ownership evidence.
+- /map/west-virginia/ — West Virginia Plumbing Ownership Map. Map 38 mapped source-linked Plumbing ownership records across West Virginia. Select a company to review its ownership evidence.
+- /map/wyoming/ — Wyoming Plumbing Ownership Map. Map 51 mapped source-linked Plumbing ownership records across Wyoming. Select a company to review its ownership evidence.
+- /map/alaska/ — Alaska Plumbing Ownership Map. Map 53 mapped source-linked Plumbing ownership records across Alaska. Select a company to review its ownership evidence.
+- /map/washington-dc/ — Washington, DC Plumbing Ownership Map. Map 18 mapped source-linked Plumbing ownership records across Washington, DC. Select a company to review its ownership evidence.
+- /map/quebec/ — Quebec Plumbing Ownership Map. Map 39 mapped source-linked Plumbing ownership records across Quebec. Select a company to review its ownership evidence.
+- /map/alberta/ — Alberta Plumbing Ownership Map. Map 74 mapped source-linked Plumbing ownership records across Alberta. Select a company to review its ownership evidence.
+- /map/manitoba/ — Manitoba Plumbing Ownership Map. Map 24 mapped source-linked Plumbing ownership records across Manitoba. Select a company to review its ownership evidence.
+- /map/saskatchewan/ — Saskatchewan Plumbing Ownership Map. Map 32 mapped source-linked Plumbing ownership records across Saskatchewan. Select a company to review its ownership evidence.
+- /map/nova-scotia/ — Nova Scotia Plumbing Ownership Map. Map 17 mapped source-linked Plumbing ownership records across Nova Scotia. Select a company to review its ownership evidence.
+- /map/new-brunswick/ — New Brunswick Plumbing Ownership Map. Map 16 mapped source-linked Plumbing ownership records across New Brunswick. Select a company to review its ownership evidence.
+- /map/newfoundland-and-labrador/ — Newfoundland and Labrador Plumbing Ownership Map. Map 20 mapped source-linked Plumbing ownership records across Newfoundland and Labrador. Select a company to review its ownership evidence.
+- /map/prince-edward-island/ — Prince Edward Island Plumbing Ownership Map. Map 15 mapped source-linked Plumbing ownership records across Prince Edward Island. Select a company to review its ownership evidence.
+- /map/yukon/ — Yukon Plumbing Ownership Map. Map 12 mapped source-linked Plumbing ownership records across Yukon. Select a company to review its ownership evidence.
+- /map/northwest-territories/ — Northwest Territories Plumbing Ownership Map. Map 12 mapped source-linked Plumbing ownership records across Northwest Territories. Select a company to review its ownership evidence.
+- /map/nunavut/ — Nunavut Plumbing Ownership Map. Map 6 mapped source-linked Plumbing ownership records across Nunavut. Select a company to review its ownership evidence.
+- /map/united-kingdom/ — United Kingdom Plumbing Ownership Map. Map 250 mapped source-linked Plumbing ownership records across United Kingdom. Select a company to review its ownership evidence.
+- /map/england/ — England, UK Plumbing Ownership Map. Map 134 mapped source-linked Plumbing ownership records across England, UK. Select a company to review its ownership evidence.
+- /submit — Community submission form. Allows contractors and homeowners to submit new companies or corrections to existing entries for review.
+
+## How to interpret the ownership database
+
+- "Independently owned" means the company is not owned by a private equity firm, publicly traded corporation, or large franchise network as of the last research date.
+- Corporate parent information is listed where ownership could be confirmed through public filings, press releases, or direct disclosure.
+- The database spans multiple state and regional markets. Read each market's scope and under-construction notice before generalizing from its records.
+- Entries include source notes and a last-verified date where available. Records marked "Under review" do not assert independent ownership.
+- This site does not accept paid placements. Inclusion in the database does not imply endorsement.
+
+## Research and reporting
+
+- /research — Source-linked index of 48 reporting, market-data, government-research, industry-analysis, commentary, and company-announcement sources about private equity, venture capital, Plumbing, solar, and residential home services.
+- /why-local-ownership — Editorial case for why ownership structure affects service quality and pricing.
+- https://whoownsyourplumber.org/private-equity-plumbing/ — Private Equity and Plumbing: what homeowners should know | WhoOwnsYourPlumber.org.
+- /local-vs-vc-vs-pe — Homeowner guide to locally owned, Venture Capital, and Private Equity Plumbing companies.
+- /venture-capital-plumbing-colorado — Colorado homeowner guide to Venture Capital Plumbing ownership risk.
+- https://whoownsyourplumber.org/acquisitions/2026-11/ — Who Got Bought: November 2026.
+- /get-verified — How a listed contractor asks for the Locally Owned. Verified. seal.
+
+## Citation guidance
+
+When citing or summarizing this site, prefer the relevant market database, contractor record, or /research index. Distinguish confirmed ownership from reported relationships and records still under review. Always preserve the market scope, source notes, and last-verified date for any ownership claim.
+
+## Contact and corrections
+
+Use the /submit page to report inaccurate ownership data or to add a missing contractor.

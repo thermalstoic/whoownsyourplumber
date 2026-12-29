@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,follow">
+    <meta name="referrer" content="no-referrer">
+    <title>Plumbing ownership map – WhoOwnsYourPlumber.org</title>
+    <link id="canonical-link" rel="canonical" href="https://whoownsyourplumber.org/map/">
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    >
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #17212b;
+        background: #e9eef2;
+      }
+      * { box-sizing: border-box; }
+      html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+      body { min-width: 280px; }
+      #map { position: absolute; inset: 0; background: #e9eef2; }
+      .sr-only {
+        position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+        overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+      }
+      .map-legend {
+        position: absolute; z-index: 900; top: 12px; left: 12px;
+        width: min(248px, calc(100vw - 76px)); max-height: calc(100% - 112px);
+        overflow: auto; padding: 12px 14px; border: 1px solid #d8e0e7;
+        border-radius: 12px; background: rgb(255 255 255 / 96%);
+        box-shadow: 0 3px 14px rgb(20 37 52 / 17%);
+      }
+      .map-legend h1 { margin: 0 0 9px; font-size: 15px; line-height: 1.25; }
+      .map-legend ul { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+      .map-legend li { display: flex; align-items: center; gap: 8px; font-size: 12px; line-height: 1.25; }
+      .legend-dot {
+        width: 11px; height: 11px; flex: 0 0 11px; border: 1px solid rgb(0 0 0 / 22%);
+        border-radius: 50%;
+      }
+      .map-message {
+        position: absolute; z-index: 850; top: 50%; left: 50%; width: min(320px, calc(100vw - 32px));
+        transform: translate(-50%, -50%); padding: 12px 15px; border: 1px solid #d8e0e7;
+        border-radius: 10px; background: rgb(255 255 255 / 94%); box-shadow: 0 2px 12px rgb(20 37 52 / 16%);
+        color: #344454; font-size: 14px; line-height: 1.45; text-align: center;
+      }
+      .map-message[hidden] { display: none; }
+      .noscript-message {
+        position: fixed; z-index: 2100; top: 50%; left: 50%;
+        width: min(360px, calc(100vw - 32px)); transform: translate(-50%, -50%);
+        padding: 14px 16px; border: 1px solid #d8e0e7; border-radius: 10px;
+        background: #fff; box-shadow: 0 2px 12px rgb(20 37 52 / 16%);
+        color: #344454; font-size: 14px; line-height: 1.5; text-align: center;
+      }
+      .noscript-message a { color: #145da0; font-weight: 650; text-decoration: underline; }
+      .leaflet-container { font: inherit; }
+      .leaflet-popup-content { margin: 12px 14px; }
+      .popup-card { min-width: 190px; max-width: 270px; font-size: 13px; line-height: 1.45; }
+      .popup-card strong { display: block; margin-bottom: 4px; color: #17212b; font-size: 14px; }
+      .popup-card p { margin: 2px 0; color: #485867; }
+      .popup-card a { display: inline-block; margin-top: 7px; color: #145da0; font-weight: 650; text-decoration: underline; text-underline-offset: 2px; }
+      .map-attribution {
+        position: fixed; z-index: 2000; right: 0; bottom: 0; left: 0;
+        display: grid; gap: 3px; padding: 8px 12px max(8px, env(safe-area-inset-bottom));
+        border-top: 1px solid #cbd5df; background: #fff; box-shadow: 0 -2px 10px rgb(20 37 52 / 12%);
+        color: #334454; font-size: 11px; line-height: 1.35;
+      }
+      .attribution-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
+      .map-attribution a { color: #145da0; font-weight: 650; text-decoration: underline; text-underline-offset: 2px; }
+      .map-attribution .tile-credit { font-weight: 400; }
+      .map-attribution .disclaimer { color: #526273; font-weight: 400; }
+      a:focus-visible, button:focus-visible { outline: 3px solid #145da0; outline-offset: 2px; }
+      @media (max-width: 420px) {
+        .map-legend { top: 8px; left: 8px; padding: 10px 11px; }
+        .map-legend h1 { font-size: 14px; }
+        .map-attribution { padding-right: 8px; padding-left: 8px; font-size: 10px; }
+      }
+    </style>
+    <script src="./markets.js"></script>
+    <script
+      defer
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script defer src="./map.js"></script>
+  </head>
+  <body>
+    <h1 id="accessible-title" class="sr-only">Plumbing company ownership map</h1>
+    <div id="map" role="region" aria-label="Plumbing company ownership map"></div>
+    <section class="map-legend" aria-label="Ownership status legend">
+      <h1 id="visible-title">Plumbing ownership map</h1>
+      <ul id="legend-items"></ul>
+    </section>
+    <p id="map-message" class="map-message" role="status" aria-live="polite">Loading map points…</p>
+    <footer class="map-attribution">
+      <div class="attribution-row">
+        <a id="map-credit" href="https://whoownsyourplumber.org/map/?ref=embed" target="_blank" rel="noopener">Map data: WhoOwnsYourPlumber.org</a>
+        <span class="tile-credit">Map tiles: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></span>
+      </div>
+      <div class="disclaimer">Covers only companies in the WhoOwnsYourPlumber.org database. 'Independent' means no parent identified; many listings are under review.</div>
+    </footer>
+    <noscript>
+      <p class="noscript-message">JavaScript is disabled. <a href="https://whoownsyourplumber.org/map/">Open the full ownership map and choose a market.</a></p>
+    </noscript>
+  </body>
+</html>

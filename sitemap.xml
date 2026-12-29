@@ -1507,6 +1507,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://whoownsyourplumber.org/privacy/</loc>
+    <lastmod>2026-09-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://whoownsyourplumber.org/terms/</loc>
+    <lastmod>2026-09-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://whoownsyourplumber.org/accessibility/</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
